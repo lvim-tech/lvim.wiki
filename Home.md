@@ -28,6 +28,8 @@
 
 ![lvim-logo](https://github.com/lvim-tech/lvim/blob/master/media/lvim-ide-screenshot.png)
 
+## [YouTube](https://www.youtube.com/channel/UCSV5_UXKLl1JDZbQaYWuFKQ) channel
+
 ## Requirements
 
 ### Base
