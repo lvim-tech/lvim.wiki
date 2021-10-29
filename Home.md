@@ -1,6 +1,6 @@
 # LVIM IDE
 
-![lvim-logo](https://github.com/lvim-tech/lvim/blob/master/media/lvim-ide-logo.png)
+![LVIM IDE](https://github.com/lvim-tech/lvim/blob/master/media/lvim-ide-logo.png)
 
 [![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://github.com/lvim-tech/lvim/blob/master/LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/lvim-tech/lvim.svg?style=social&label=Star)](https://github.com/lvim-tech/lvim/stargazers/)
@@ -26,3 +26,38 @@
 ---
 
 ![lvim-logo](https://github.com/lvim-tech/lvim/blob/master/media/lvim-ide-screenshot.png)
+
+## Requirements
+
+### Base
+
+- [neovim nightly(>=0.5.0)](https://github.com/neovim/neovim/wiki/Installing-Neovim)
+- [pynvim](https://github.com/neovim/pynvim)
+- [neovim-remote](https://github.com/mhinz/neovim-remote)
+- [nodejs](https://nodejs.org/en/)
+- [ripgrep](https://github.com/BurntSushi/ripgrep)
+- [fzf](https://github.com/junegunn/fzf)
+- [rsync](https://github.com/WayneD/rsync)
+
+### External apps
+
+- [lazygit](https://github.com/jesseduffield/lazygit)
+- [lazynpm](https://github.com/jesseduffield/lazynpm)
+- [lazydocker](https://github.com/jesseduffield/lazydocker)
+
+## Current version - 1.0.0
+
+Install:
+
+```bash
+git clone https://github.com/lvim-tech/lvim.git ~/.config/nvim
+```
+
+> Important: If you installed the LVIM IDE before version 1.0.0 - I recommend a clean installation
+
+```bash
+rm -rf ~/.config/nvim
+rm -rf ~/.cache/nvim
+rm -rf ~/.local/share/nvim
+git clone https://github.com/lvim-tech/lvim.git ~/.config/nvim
+```
