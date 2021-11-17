@@ -21,7 +21,7 @@
 -   Linters
 -   Autoformat
 -   Custom settings for projects
--   62 plugins
+-   63 plugins
 -   Loading time - ~065.000
 
 ---
