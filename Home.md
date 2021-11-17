@@ -42,7 +42,7 @@
 -   [fzf](https://github.com/junegunn/fzf)
 -   [rsync](https://github.com/WayneD/rsync)
 
-## Current version - 1.1.0
+## Current version - 1.1.1
 
 Install:
 
